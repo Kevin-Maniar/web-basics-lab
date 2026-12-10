@@ -215,4 +215,12 @@ footer p {
         grid-template-rows: repeat(8, 100px);
     }
 
+    body{
+        background-color:  rgb(7, 68, 92);
+    }
+
+    header{
+        width: 120%;
+    }
+
 }
